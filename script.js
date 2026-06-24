@@ -2,11 +2,18 @@
 const nav_button = document.getElementById("mobile-nav-button");
 const mobile_lines = document.querySelectorAll(".mobile-nav-line");
 const nav = document.getElementById("nav");
+const nav_logo = document.querySelector(".navbar-brand");
 const content = document.getElementById("content");
 nav_button.addEventListener("click", () => {
-    nav.classList.toggle("show");
-    for(let i = 0; i < mobile_lines.length; i++) {
-        mobile_lines[i].style.stroke= ("white");
+    if (!nav.classList.contains("show")) {
+        nav.classList.add("show");
+        nav_logo.style.backgroundColor = "white";
+    } else {
+        nav.classList.remove("show");
+        nav_logo.style.backgroundColor = "transparent";
+    }
+    for (let i = 0; i < mobile_lines.length; i++) {
+        mobile_lines[i].stroke = ("white");
     }
 
 });
@@ -18,7 +25,7 @@ const bookmark_content = document.getElementById("bookmark-tab");
 const intelligent_content = document.getElementById("intelligent-tab");
 const share_content = document.getElementById("share-tab");
 
- 
+
 document.getElementById("tab-topic-1").addEventListener("click", function () {
     document.getElementById("tab-topic-1").classList.add("active-tab-topic");
     bookmark_content.classList.add("active-tab-content");
@@ -66,13 +73,19 @@ document.getElementById("tab-topic-3").addEventListener("click", function () {
 
 function hideAnswers() {
     document.querySelectorAll(".ans").forEach((a) => {
-        a.style.display = "none";
+        a.classList.remove("show");
     });
 }
 
 document.querySelectorAll(".qna-set").forEach((qna) => {
     qna.addEventListener("click", () => {
+        if (!qna.querySelector(".ans").classList.contains("show")) {
         hideAnswers();
-        qna.querySelector(".ans").style.display = "block";
+        qna.querySelector(".ans").classList.add("show");
+        qna.querySelector(".q-arrow").src = "images/close-arrow.png";
+        } else{
+            hideAnswers();
+            qna.querySelector(".q-arrow").src = "images/icon-arrow.svg";
+        }
     });
 })

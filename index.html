@@ -27,70 +27,46 @@
 </head>
 
 <body>
-      <header>
-        <div class="navbar">
-          <div class="navbar-brand"><img src="images/logo-bookmark.svg"></div>
-          <div class="menu">
-            <button class="mobile-nav-button" id="mobile-nav-button">
-              <svg width="20" height="10">
-                <line x1="0" y1="5" x2="20" y2="5" stroke="black" stroke-width="3" class="mobile-line"/>
-              </svg>
-              <svg width="20" height="10">
-                <line x1="0" y1="3" x2="20" y2="3" stroke="black" stroke-width="3" class="mobile-line" />
-              </svg>
-              <svg width="20" height="10">
-                <line x1="0" y1="1" x2="20" y2="1" stroke="black" stroke-width="3" class="mobile-line" />
-              </svg>
-            </button>
-            <ul class="nav" id="nav">
-              <a class="nav-item">FEATURES</a>
-              <a class="nav-item">PRICING</a>
-              <a class="nav-item">CONTACT</a>
-              <a class="nav-item"><button class="nav-text orange-button ">LOGIN</button></a>
-            </ul>
-          </div>
-        </div>
-        <!-- <nav class="navbar navbar-expand-lg">
-          <a class="navbar-brand"><img src="images/logo-bookmark.svg"></a>
-          <div class="menu ">
-            <button class="mobile-nav-button-container" id="mobile-nav-button-container">
-              <svg width="20" height="10" xmlns="http://www.w3.org/2000/svg">
-                <line x1="0" y1="5" x2="20" y2="5" stroke="black" stroke-width="3" />
-              </svg>
-              <svg width="20" height="10" xmlns="http://www.w3.org/2000/svg">
-                <line x1="0" y1="3" x2="20" y2="3" stroke="black" stroke-width="3" />
-              </svg>
-              <svg width="20" height="10" xmlns="http://www.w3.org/2000/svg">
-                <line x1="0" y1="1" x2="20" y2="1" stroke="black" stroke-width="3" />
-              </svg>
-            </button>
-          </div>
-            <ul class="navbar-nav" id="navbar-nav">
-              <li class="nav-item"><a class="nav-link nav-text">FEATURES</a></li>
-              <li class="nav-item"><a class="nav-link nav-text">PRICING</a></li>
-              <li class="nav-item"><a class="nav-link nav-text">CONTACT</a></li>
-              <li class="nav-item"><a class="nav-link"><button class="nav-text orange-button ">LOGIN</button><a></li>
-            </ul>
-        </nav> -->
+  <header>
+    <div class="navbar">
+      <div class="navbar-brand"><img src="images/logo-bookmark.svg"></div>
+      <button class="mobile-button" id="mobile-nav-button">
+        <svg width="20" height="10">
+          <line x1="0" y1="5" x2="20" y2="5" stroke="black" stroke-width="3" class="mobile-line" />
+        </svg>
+        <svg width="20" height="10">
+          <line x1="0" y1="3" x2="20" y2="3" stroke="black" stroke-width="3" class="mobile-line" />
+        </svg>
+        <svg width="20" height="10">
+          <line x1="0" y1="1" x2="20" y2="1" stroke="black" stroke-width="3" class="mobile-line" />
+        </svg>
+      </button>
+      <ul class="nav" id="nav">
+        <li class="nav-item"><a href="#">FEATURES</a></li>
+        <li class="nav-item"><a href="#">PRICING</a></li>
+        <li class="nav-item"><a href="#">CONTACT</a></li>
+        <li class="nav-item"><button class="nav-text orange-button ">LOGIN</button></li>
+      </ul>
+    </div>
 
-        <section class="hero">
-          <div class="row">
-            <div class="col-12 col-lg-6 order-1 order-lg-2 img-col"><img class="hero-image"
-                src="images/illustration-hero.svg"></div>
-            <div class="col-12 col-lg-6 order-2 order-lg-1 text-col">
-              <div class="hero-text">
-                <h1>A Simple Bookmark Manager</h1>
-                <p class="normal-text">A clean and simple interface to organize your favourite websites. Open a new
-                  browser tab and see your sites load instantly. Try it for free.</p>
-                <div class="button-div">
-                  <button class="chrome-button blue-button">Get it on Chrome</button>
-                  <button class="firefox-button">Get it on Firefox</button>
-                </div>
-              </div>
+    <section class="hero container">
+      <div class="row">
+        <div class="col-12 col-lg-6 order-1 order-lg-2 img-col"><img class="hero-image"
+            src="images/illustration-hero.svg"></div>
+        <div class="col-12 col-lg-6 order-2 order-lg-1 text-col">
+          <div class="hero-text">
+            <h1>A Simple Bookmark Manager</h1>
+            <p class="normal-text">A clean and simple interface to organize your favourite websites. Open a new
+              browser tab and see your sites load instantly. Try it for free.</p>
+            <div class="button-div">
+              <button class="chrome-button blue-button">Get it on Chrome</button>
+              <button class="firefox-button">Get it on Firefox</button>
             </div>
           </div>
-        </section>
-      </header>
+        </div>
+      </div>
+    </section>
+  </header>
   <main>
     <section class="features-section">
       <div class="content">
@@ -250,7 +226,7 @@
             <div class="qna-container">
               <div class="qna-set" id="qna-set1">
                 <div class="q">
-                  <span>What is Bookmark?</span><img src="images/icon-arrow.svg">
+                  <span>What is Bookmark?</span><img class="q-arrow" src="images/icon-arrow.svg">
                 </div>
                 <div class="ans">
                   <p class="a-text">
@@ -261,7 +237,7 @@
               </div>
               <div class="qna-set" id="qna-set2">
                 <div class="q">
-                  <span>How can I request a new browser?</span><img src="images/icon-arrow.svg">
+                  <span>How can I request a new browser?</span><img class="q-arrow" src="images/icon-arrow.svg">
                 </div>
 
                 <div class="ans">
@@ -274,7 +250,7 @@
               </div>
               <div class="qna-set" id="qna-set3">
                 <div class="q">
-                  <span>Is there a mobile app?</span><img src="images/icon-arrow.svg">
+                  <span>Is there a mobile app?</span><img class="q-arrow" src="images/icon-arrow.svg">
                 </div>
 
                 <div class="ans">
@@ -287,7 +263,7 @@
               </div>
               <div class="qna-set" id="qna-set4">
                 <div class="q">
-                  <span>What about other Chromium browsers?</span><img src="images/icon-arrow.svg">
+                  <span>What about other Chromium browsers?</span><img class="q-arrow" src="images/icon-arrow.svg">
                 </div>
 
                 <div class="ans">
